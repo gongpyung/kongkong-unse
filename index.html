@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>콩콩 운세 - 콩부부의 하루</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>콩콩 운세</h1>
+            <p class="subtitle">콩부부의 오늘의 운세</p>
+        </header>
+
+        <main>
+            <div class="character-area">
+                <img src="kong_bubu.png" alt="콩부부 캐릭터" class="mascot">
+            </div>
+
+            <div class="fortune-card" id="fortuneCard" style="display: none;">
+                <div class="fortune-content">
+                    <h3>오늘의 운세</h3>
+                    <p id="fortuneText">여기에 운세가 나옵니다.</p>
+                </div>
+            </div>
+
+            <button id="checkFortuneBtn" class="btn-primary">운세 확인하기</button>
+        </main>
+
+        <footer>
+            <p>© 2025 콩부부 (준콩 & 윤콩)</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
